@@ -1,0 +1,422 @@
+{
+ "name": "Album d'inverno e Natale",
+ "pages": [
+  {
+   "name": "Neve e ghiaccio",
+   "emblem": "em_0.png",
+   "cards": [
+    {
+     "name": "Fiocco di neve",
+     "stars": 1,
+     "image": "card_0_0.png"
+    },
+    {
+     "name": "Palla di neve",
+     "stars": 1,
+     "image": "card_0_1.png"
+    },
+    {
+     "name": "Ghiaccioli",
+     "stars": 1,
+     "image": "card_0_2.png"
+    },
+    {
+     "name": "Nuvola di neve",
+     "stars": 1,
+     "image": "card_0_3.png"
+    },
+    {
+     "name": "Lago ghiacciato",
+     "stars": 1,
+     "image": "card_0_4.png"
+    },
+    {
+     "name": "Pupazzo di neve",
+     "stars": 2,
+     "image": "card_0_5.png"
+    },
+    {
+     "name": "Igloo",
+     "stars": 2,
+     "image": "card_0_6.png"
+    },
+    {
+     "name": "Montagna innevata",
+     "stars": 2,
+     "image": "card_0_7.png"
+    },
+    {
+     "name": "Aurora boreale",
+     "stars": 3,
+     "image": "card_0_8.png"
+    }
+   ],
+   "name_en": "Snow and ice"
+  },
+  {
+   "name": "Animali d'inverno",
+   "emblem": "em_1.png",
+   "cards": [
+    {
+     "name": "Pinguino",
+     "stars": 1,
+     "image": "card_1_0.png"
+    },
+    {
+     "name": "Orso polare",
+     "stars": 1,
+     "image": "card_1_1.png"
+    },
+    {
+     "name": "Volpe artica",
+     "stars": 1,
+     "image": "card_1_2.png"
+    },
+    {
+     "name": "Foca",
+     "stars": 1,
+     "image": "card_1_3.png"
+    },
+    {
+     "name": "Gufo delle nevi",
+     "stars": 1,
+     "image": "card_1_4.png"
+    },
+    {
+     "name": "Renna",
+     "stars": 2,
+     "image": "card_1_5.png"
+    },
+    {
+     "name": "Tricheco",
+     "stars": 2,
+     "image": "card_1_6.png"
+    },
+    {
+     "name": "Lupo",
+     "stars": 2,
+     "image": "card_1_7.png"
+    },
+    {
+     "name": "Famiglia di pinguini",
+     "stars": 3,
+     "image": "card_1_8.png"
+    }
+   ],
+   "name_en": "Winter animals"
+  },
+  {
+   "name": "Vestiti caldi",
+   "emblem": "em_2.png",
+   "cards": [
+    {
+     "name": "Sciarpa",
+     "stars": 1,
+     "image": "card_2_0.png"
+    },
+    {
+     "name": "Berretto",
+     "stars": 1,
+     "image": "card_2_1.png"
+    },
+    {
+     "name": "Guanti",
+     "stars": 1,
+     "image": "card_2_2.png"
+    },
+    {
+     "name": "Calzettoni",
+     "stars": 1,
+     "image": "card_2_3.png"
+    },
+    {
+     "name": "Stivali",
+     "stars": 1,
+     "image": "card_2_4.png"
+    },
+    {
+     "name": "Paraorecchie",
+     "stars": 2,
+     "image": "card_2_5.png"
+    },
+    {
+     "name": "Maglione",
+     "stars": 2,
+     "image": "card_2_6.png"
+    },
+    {
+     "name": "Cappotto",
+     "stars": 2,
+     "image": "card_2_7.png"
+    },
+    {
+     "name": "Maglione di Natale",
+     "stars": 3,
+     "image": "card_2_8.png"
+    }
+   ],
+   "name_en": "Warm clothes"
+  },
+  {
+   "name": "Sport sulla neve",
+   "emblem": "em_3.png",
+   "cards": [
+    {
+     "name": "Sci",
+     "stars": 1,
+     "image": "card_3_0.png"
+    },
+    {
+     "name": "Slittino",
+     "stars": 1,
+     "image": "card_3_1.png"
+    },
+    {
+     "name": "Pattini",
+     "stars": 1,
+     "image": "card_3_2.png"
+    },
+    {
+     "name": "Snowboard",
+     "stars": 1,
+     "image": "card_3_3.png"
+    },
+    {
+     "name": "Casco da sci",
+     "stars": 1,
+     "image": "card_3_4.png"
+    },
+    {
+     "name": "Bob",
+     "stars": 2,
+     "image": "card_3_5.png"
+    },
+    {
+     "name": "Hockey",
+     "stars": 2,
+     "image": "card_3_6.png"
+    },
+    {
+     "name": "Curling",
+     "stars": 2,
+     "image": "card_3_7.png"
+    },
+    {
+     "name": "Coppa della neve",
+     "stars": 3,
+     "image": "card_3_8.png"
+    }
+   ],
+   "name_en": "Snow sports"
+  },
+  {
+   "name": "Dolci di Natale",
+   "emblem": "em_4.png",
+   "cards": [
+    {
+     "name": "Panettone",
+     "stars": 1,
+     "image": "card_4_0.png"
+    },
+    {
+     "name": "Pandoro",
+     "stars": 1,
+     "image": "card_4_1.png"
+    },
+    {
+     "name": "Omino di zenzero",
+     "stars": 1,
+     "image": "card_4_2.png"
+    },
+    {
+     "name": "Bastoncino di zucchero",
+     "stars": 1,
+     "image": "card_4_3.png"
+    },
+    {
+     "name": "Torrone",
+     "stars": 1,
+     "image": "card_4_4.png"
+    },
+    {
+     "name": "Cioccolata calda",
+     "stars": 2,
+     "image": "card_4_5.png"
+    },
+    {
+     "name": "Tronchetto",
+     "stars": 2,
+     "image": "card_4_6.png"
+    },
+    {
+     "name": "Biscotti a stella",
+     "stars": 2,
+     "image": "card_4_7.png"
+    },
+    {
+     "name": "Casetta di zenzero",
+     "stars": 3,
+     "image": "card_4_8.png"
+    }
+   ],
+   "name_en": "Christmas treats"
+  },
+  {
+   "name": "Addobbi",
+   "emblem": "em_5.png",
+   "cards": [
+    {
+     "name": "Pallina rossa",
+     "stars": 1,
+     "image": "card_5_0.png"
+    },
+    {
+     "name": "Pallina dorata",
+     "stars": 1,
+     "image": "card_5_1.png"
+    },
+    {
+     "name": "Campanelle",
+     "stars": 1,
+     "image": "card_5_2.png"
+    },
+    {
+     "name": "Fiocco rosso",
+     "stars": 1,
+     "image": "card_5_3.png"
+    },
+    {
+     "name": "Candela",
+     "stars": 1,
+     "image": "card_5_4.png"
+    },
+    {
+     "name": "Ghirlanda",
+     "stars": 2,
+     "image": "card_5_5.png"
+    },
+    {
+     "name": "Calza di Natale",
+     "stars": 2,
+     "image": "card_5_6.png"
+    },
+    {
+     "name": "Vischio",
+     "stars": 2,
+     "image": "card_5_7.png"
+    },
+    {
+     "name": "Albero di Natale",
+     "stars": 3,
+     "image": "card_5_8.png"
+    }
+   ],
+   "name_en": "Decorations"
+  },
+  {
+   "name": "Regali",
+   "emblem": "em_6.png",
+   "cards": [
+    {
+     "name": "Pacco rosso",
+     "stars": 1,
+     "image": "card_6_0.png"
+    },
+    {
+     "name": "Pacco verde",
+     "stars": 1,
+     "image": "card_6_1.png"
+    },
+    {
+     "name": "Pacco a righe",
+     "stars": 1,
+     "image": "card_6_2.png"
+    },
+    {
+     "name": "Pacchettino",
+     "stars": 1,
+     "image": "card_6_3.png"
+    },
+    {
+     "name": "Orsetto",
+     "stars": 1,
+     "image": "card_6_4.png"
+    },
+    {
+     "name": "Trenino",
+     "stars": 2,
+     "image": "card_6_5.png"
+    },
+    {
+     "name": "Pila di regali",
+     "stars": 2,
+     "image": "card_6_6.png"
+    },
+    {
+     "name": "Sacco dei regali",
+     "stars": 2,
+     "image": "card_6_7.png"
+    },
+    {
+     "name": "Slitta dei regali",
+     "stars": 3,
+     "image": "card_6_8.png"
+    }
+   ],
+   "name_en": "Gifts"
+  },
+  {
+   "name": "Notte di festa",
+   "emblem": "em_7.png",
+   "cards": [
+    {
+     "name": "Luna",
+     "stars": 1,
+     "image": "card_7_0.png"
+    },
+    {
+     "name": "Stella cometa",
+     "stars": 1,
+     "image": "card_7_1.png"
+    },
+    {
+     "name": "Lanterna",
+     "stars": 1,
+     "image": "card_7_2.png"
+    },
+    {
+     "name": "Casetta innevata",
+     "stars": 1,
+     "image": "card_7_3.png"
+    },
+    {
+     "name": "Pino innevato",
+     "stars": 1,
+     "image": "card_7_4.png"
+    },
+    {
+     "name": "Camino acceso",
+     "stars": 2,
+     "image": "card_7_5.png"
+    },
+    {
+     "name": "Mezzanotte",
+     "stars": 2,
+     "image": "card_7_6.png"
+    },
+    {
+     "name": "Brindisi",
+     "stars": 2,
+     "image": "card_7_7.png"
+    },
+    {
+     "name": "Fuochi d'artificio",
+     "stars": 3,
+     "image": "card_7_8.png"
+    }
+   ],
+   "name_en": "Holiday night"
+  }
+ ],
+ "name_en": "Winter & Christmas Album"
+}
