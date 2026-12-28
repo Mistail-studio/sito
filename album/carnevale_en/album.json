@@ -1,0 +1,494 @@
+{
+ "name": "Album di Carnevale e San Valentino",
+ "pages": [
+  {
+   "name": "Maschere",
+   "emblem": "em_0.png",
+   "cards": [
+    {
+     "name": "Mascherina",
+     "stars": 1,
+     "image": "card_0_0.png",
+     "name_en": "Eye mask"
+    },
+    {
+     "name": "Arlecchino",
+     "stars": 1,
+     "image": "card_0_1.png",
+     "name_en": "Harlequin"
+    },
+    {
+     "name": "Maschera con piume",
+     "stars": 1,
+     "image": "card_0_2.png",
+     "name_en": "Feather mask"
+    },
+    {
+     "name": "Maschera di gatto",
+     "stars": 1,
+     "image": "card_0_3.png",
+     "name_en": "Cat mask"
+    },
+    {
+     "name": "Bauta",
+     "stars": 1,
+     "image": "card_0_4.png",
+     "name_en": "Bauta"
+    },
+    {
+     "name": "Maschera dorata",
+     "stars": 2,
+     "image": "card_0_5.png",
+     "name_en": "Golden mask"
+    },
+    {
+     "name": "Giullare",
+     "stars": 2,
+     "image": "card_0_6.png",
+     "name_en": "Jester"
+    },
+    {
+     "name": "Maschera a bastone",
+     "stars": 2,
+     "image": "card_0_7.png",
+     "name_en": "Stick mask"
+    },
+    {
+     "name": "Maschera veneziana",
+     "stars": 3,
+     "image": "card_0_8.png",
+     "name_en": "Venetian mask"
+    }
+   ],
+   "name_en": "Masks"
+  },
+  {
+   "name": "Coriandoli e feste",
+   "emblem": "em_1.png",
+   "cards": [
+    {
+     "name": "Coriandoli",
+     "stars": 1,
+     "image": "card_1_0.png",
+     "name_en": "Confetti"
+    },
+    {
+     "name": "Stelle filanti",
+     "stars": 1,
+     "image": "card_1_1.png",
+     "name_en": "Streamers"
+    },
+    {
+     "name": "Trombetta",
+     "stars": 1,
+     "image": "card_1_2.png",
+     "name_en": "Party horn"
+    },
+    {
+     "name": "Lingua di Menelik",
+     "stars": 1,
+     "image": "card_1_3.png",
+     "name_en": "Party blower"
+    },
+    {
+     "name": "Cappellino",
+     "stars": 1,
+     "image": "card_1_4.png",
+     "name_en": "Party hat"
+    },
+    {
+     "name": "Palloncini",
+     "stars": 2,
+     "image": "card_1_5.png",
+     "name_en": "Balloons"
+    },
+    {
+     "name": "Sparacoriandoli",
+     "stars": 2,
+     "image": "card_1_6.png",
+     "name_en": "Confetti popper"
+    },
+    {
+     "name": "Pentolaccia",
+     "stars": 2,
+     "image": "card_1_7.png",
+     "name_en": "Piñata"
+    },
+    {
+     "name": "Gran festa",
+     "stars": 3,
+     "image": "card_1_8.png",
+     "name_en": "Big party"
+    }
+   ],
+   "name_en": "Confetti and parties"
+  },
+  {
+   "name": "Dolci di Carnevale",
+   "emblem": "em_2.png",
+   "cards": [
+    {
+     "name": "Chiacchiere",
+     "stars": 1,
+     "image": "card_2_0.png",
+     "name_en": "Chiacchiere"
+    },
+    {
+     "name": "Castagnole",
+     "stars": 1,
+     "image": "card_2_1.png",
+     "name_en": "Castagnole"
+    },
+    {
+     "name": "Frittelle",
+     "stars": 1,
+     "image": "card_2_2.png",
+     "name_en": "Fritters"
+    },
+    {
+     "name": "Bombolone",
+     "stars": 1,
+     "image": "card_2_3.png",
+     "name_en": "Doughnut"
+    },
+    {
+     "name": "Graffa",
+     "stars": 1,
+     "image": "card_2_4.png",
+     "name_en": "Sugar ring"
+    },
+    {
+     "name": "Cannolo",
+     "stars": 2,
+     "image": "card_2_5.png",
+     "name_en": "Cannolo"
+    },
+    {
+     "name": "Cicerchiata",
+     "stars": 2,
+     "image": "card_2_6.png",
+     "name_en": "Cicerchiata"
+    },
+    {
+     "name": "Zeppola",
+     "stars": 2,
+     "image": "card_2_7.png",
+     "name_en": "Zeppola"
+    },
+    {
+     "name": "Vassoio di dolci",
+     "stars": 3,
+     "image": "card_2_8.png",
+     "name_en": "Tray of sweets"
+    }
+   ],
+   "name_en": "Carnival sweets"
+  },
+  {
+   "name": "Costumi",
+   "emblem": "em_3.png",
+   "cards": [
+    {
+     "name": "Cappello da pirata",
+     "stars": 1,
+     "image": "card_3_0.png",
+     "name_en": "Pirate hat"
+    },
+    {
+     "name": "Corona",
+     "stars": 1,
+     "image": "card_3_1.png",
+     "name_en": "Crown"
+    },
+    {
+     "name": "Bacchetta magica",
+     "stars": 1,
+     "image": "card_3_2.png",
+     "name_en": "Magic wand"
+    },
+    {
+     "name": "Cappello da strega",
+     "stars": 1,
+     "image": "card_3_3.png",
+     "name_en": "Witch hat"
+    },
+    {
+     "name": "Cappello da cowboy",
+     "stars": 1,
+     "image": "card_3_4.png",
+     "name_en": "Cowboy hat"
+    },
+    {
+     "name": "Elmo da cavaliere",
+     "stars": 2,
+     "image": "card_3_5.png",
+     "name_en": "Knight helmet"
+    },
+    {
+     "name": "Casco da astronauta",
+     "stars": 2,
+     "image": "card_3_6.png",
+     "name_en": "Space helmet"
+    },
+    {
+     "name": "Mantello da eroe",
+     "stars": 2,
+     "image": "card_3_7.png",
+     "name_en": "Hero cape"
+    },
+    {
+     "name": "Baule dei costumi",
+     "stars": 3,
+     "image": "card_3_8.png",
+     "name_en": "Costume trunk"
+    }
+   ],
+   "name_en": "Costumes"
+  },
+  {
+   "name": "Sfilata",
+   "emblem": "em_4.png",
+   "cards": [
+    {
+     "name": "Tamburo",
+     "stars": 1,
+     "image": "card_4_0.png",
+     "name_en": "Drum"
+    },
+    {
+     "name": "Tromba",
+     "stars": 1,
+     "image": "card_4_1.png",
+     "name_en": "Trumpet"
+    },
+    {
+     "name": "Piatti",
+     "stars": 1,
+     "image": "card_4_2.png",
+     "name_en": "Cymbals"
+    },
+    {
+     "name": "Birilli",
+     "stars": 1,
+     "image": "card_4_3.png",
+     "name_en": "Juggling pins"
+    },
+    {
+     "name": "Bandierine",
+     "stars": 1,
+     "image": "card_4_4.png",
+     "name_en": "Bunting"
+    },
+    {
+     "name": "Trampoli",
+     "stars": 2,
+     "image": "card_4_5.png",
+     "name_en": "Stilts"
+    },
+    {
+     "name": "Monociclo",
+     "stars": 2,
+     "image": "card_4_6.png",
+     "name_en": "Unicycle"
+    },
+    {
+     "name": "Fisarmonica",
+     "stars": 2,
+     "image": "card_4_7.png",
+     "name_en": "Accordion"
+    },
+    {
+     "name": "Carro allegorico",
+     "stars": 3,
+     "image": "card_4_8.png",
+     "name_en": "Parade float"
+    }
+   ],
+   "name_en": "Parade"
+  },
+  {
+   "name": "Cuori e amore",
+   "emblem": "em_5.png",
+   "cards": [
+    {
+     "name": "Cuore rosso",
+     "stars": 1,
+     "image": "card_5_0.png",
+     "name_en": "Red heart"
+    },
+    {
+     "name": "Cuoricini",
+     "stars": 1,
+     "image": "card_5_1.png",
+     "name_en": "Little hearts"
+    },
+    {
+     "name": "Lettera d'amore",
+     "stars": 1,
+     "image": "card_5_2.png",
+     "name_en": "Love letter"
+    },
+    {
+     "name": "Lucchetto d'amore",
+     "stars": 1,
+     "image": "card_5_3.png",
+     "name_en": "Love lock"
+    },
+    {
+     "name": "Chiave del cuore",
+     "stars": 1,
+     "image": "card_5_4.png",
+     "name_en": "Heart key"
+    },
+    {
+     "name": "Palloncini cuore",
+     "stars": 2,
+     "image": "card_5_5.png",
+     "name_en": "Heart balloons"
+    },
+    {
+     "name": "Arco di Cupido",
+     "stars": 2,
+     "image": "card_5_6.png",
+     "name_en": "Cupid's bow"
+    },
+    {
+     "name": "Anello",
+     "stars": 2,
+     "image": "card_5_7.png",
+     "name_en": "Ring"
+    },
+    {
+     "name": "Cuore di cristallo",
+     "stars": 3,
+     "image": "card_5_8.png",
+     "name_en": "Crystal heart"
+    }
+   ],
+   "name_en": "Hearts and love"
+  },
+  {
+   "name": "Regali d'amore",
+   "emblem": "em_6.png",
+   "cards": [
+    {
+     "name": "Rosa rossa",
+     "stars": 1,
+     "image": "card_6_0.png",
+     "name_en": "Red rose"
+    },
+    {
+     "name": "Cioccolatino",
+     "stars": 1,
+     "image": "card_6_1.png",
+     "name_en": "Chocolate"
+    },
+    {
+     "name": "Biglietto",
+     "stars": 1,
+     "image": "card_6_2.png",
+     "name_en": "Greeting card"
+    },
+    {
+     "name": "Orsetto col cuore",
+     "stars": 1,
+     "image": "card_6_3.png",
+     "name_en": "Heart teddy"
+    },
+    {
+     "name": "Caramelle",
+     "stars": 1,
+     "image": "card_6_4.png",
+     "name_en": "Sweets"
+    },
+    {
+     "name": "Mazzo di rose",
+     "stars": 2,
+     "image": "card_6_5.png",
+     "name_en": "Bunch of roses"
+    },
+    {
+     "name": "Cioccolatini",
+     "stars": 2,
+     "image": "card_6_6.png",
+     "name_en": "Chocolates"
+    },
+    {
+     "name": "Torta a cuore",
+     "stars": 2,
+     "image": "card_6_7.png",
+     "name_en": "Heart cake"
+    },
+    {
+     "name": "Scrigno d'amore",
+     "stars": 3,
+     "image": "card_6_8.png",
+     "name_en": "Love casket"
+    }
+   ],
+   "name_en": "Love gifts"
+  },
+  {
+   "name": "Serata romantica",
+   "emblem": "em_7.png",
+   "cards": [
+    {
+     "name": "Fragole al cioccolato",
+     "stars": 1,
+     "image": "card_7_0.png",
+     "name_en": "Choco strawberries"
+    },
+    {
+     "name": "Candele",
+     "stars": 1,
+     "image": "card_7_1.png",
+     "name_en": "Candles"
+    },
+    {
+     "name": "Colombe",
+     "stars": 1,
+     "image": "card_7_2.png",
+     "name_en": "Doves"
+    },
+    {
+     "name": "Cigni innamorati",
+     "stars": 1,
+     "image": "card_7_3.png",
+     "name_en": "Swans in love"
+    },
+    {
+     "name": "Coppa di gelato",
+     "stars": 1,
+     "image": "card_7_4.png",
+     "name_en": "Ice cream cup"
+    },
+    {
+     "name": "Gondola",
+     "stars": 2,
+     "image": "card_7_5.png",
+     "name_en": "Gondola"
+    },
+    {
+     "name": "Carillon",
+     "stars": 2,
+     "image": "card_7_6.png",
+     "name_en": "Music box"
+    },
+    {
+     "name": "Mongolfiera",
+     "stars": 2,
+     "image": "card_7_7.png",
+     "name_en": "Hot-air balloon"
+    },
+    {
+     "name": "Cielo di cuori",
+     "stars": 3,
+     "image": "card_7_8.png",
+     "name_en": "Sky of hearts"
+    }
+   ],
+   "name_en": "Romantic evening"
+  }
+ ],
+ "name_en": "Carnival & Valentine's Album"
+}
